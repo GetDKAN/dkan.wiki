@@ -10,6 +10,7 @@
   * Wouldn't we have just as many problems with a serialized array? If the logic depends on a certain array structure, it will still break if the structure changes. At least with database updates, you have an easy path to bring all existing records up-to-date.
   * "Wouldn't we have just as many problems with a serialized array?" You don't have to make schema updates if there is a single field for config storage. 
 * Would the entity reference between _dataset_ and _visualization_ be on the _dataset_ node or the _visualization_ entity? Or would a _visualization_ simply automatically inherit the _dataset_(s) from the _resource_(s) it uses?
+* How do we handle predefined viz configurations vs. an public interactive tool like the current recline? If we use recline (or cartoDB or whatever) for both, how does that work?
 
 #### Dan's pow
 
