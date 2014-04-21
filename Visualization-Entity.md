@@ -8,7 +8,7 @@
   * Wouldn't we have just as many problems with a serialized array? If the logic depends on a certain array structure, it will still break if the structure changes. At least with database updates, you have an easy path to bring all existing records up-to-date.
 
 ### Proposed Structure
-(Initial proposal by dan)
+(Initial proposal by @dafeder)
 
 * **dkan_visualization** module defines a _visualization_ entity. _Vidsualizations_ all have a hard-coded multiple-value entity reference field, which in a standard configuration points to a single or set of _resource_ nodes.
 * A visualization handler module, such as **recline** or **choloropleth**, defines a complex configuration widget and display handler to build a visualization based on the filefield from _resource_ with fields and display logic as necessary. Specialized handlers could be written to allow for mashups from two or more different _resources_. Structure should accommodate a later dev phase that could allow for mashups across multiple _datasets_. The field handler module is separate from the bundle, to allow for re-use in other data architectures. 
