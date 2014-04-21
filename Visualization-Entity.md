@@ -6,6 +6,7 @@
 * Recline vs not-Recline: https://github.com/ckan/ckanext-basiccharts
 * How can we allow configuration without hamstringing ourselves in the future. If we add fields now and publish them what if we want to add or remove in the future? Should we just store items as a serialized array so we don't have to worry about database updates?
   * Wouldn't we have just as many problems with a serialized array? If the logic depends on a certain array structure, it will still break if the structure changes. At least with database updates, you have an easy path to bring all existing records up-to-date.
+  * "Wouldn't we have just as many problems with a serialized array?" You don't have to make schema updates if there is a single field for config storage. 
 
 ### Proposed Structure
 (Initial proposal by @dafeder)
