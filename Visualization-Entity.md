@@ -7,7 +7,7 @@
 * How can we allow configuration without hamstringing ourselves in the future. If we add fields now and publish them what if we want to add or remove in the future? Should we just store items as a serialized array so we don't have to worry about database updates?
   * Wouldn't we have just as many problems with a serialized array? If the logic depends on a certain array structure, it will still break if the structure changes. At least with database updates, you have an easy path to bring all existing records up-to-date.
   * "Wouldn't we have just as many problems with a serialized array?" You don't have to make schema updates if there is a single field for config storage. 
-* Would the entity reference between _dataset_ and _visualization_ be on the _dataset_ node or the _visualization_ entity? Or would a visualization simply automatically inherit the dataset(s) from the resource(s) it uses?
+* Would the entity reference between _dataset_ and _visualization_ be on the _dataset_ node or the _visualization_ entity? Or would a _visualization_ simply automatically inherit the _dataset_(s) from the _resource_(s) it uses?
 
 ### Proposed Structure
 (Initial proposal by @dafeder)
