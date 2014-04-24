@@ -15,7 +15,7 @@
 #### Dan's pow
 
 * **dkan_visualization** module defines a _visualization_ entity. _Vidsualizations_ all have a hard-coded multiple-value entity reference field, which in a standard configuration points to a single or set of _resource_ nodes.
-* A visualization handler module, such as **recline** or **choloropleth**, defines a complex field type with configuration widget and display handler to build a visualization based on the filefield from _resource_ with fields and display logic as necessary. Specialized handlers could be written to allow for mashups from two or more different _resources_. Structure should accommodate a later dev phase that could allow for mashups across multiple _datasets_. The field handler module is separate from the bundle, to allow for re-use in other data architectures. 
+* A visualization handler module, such as **recline** or **choloropleth**, defines a complex field type with configuration widget and display handler to build a visualization based on the filefield (or datastore!) from _resource_ with fields and display logic as necessary. Specialized handlers could be written to allow for mashups from two or more different _resources_. Structure should accommodate a later dev phase that could allow for mashups across multiple _datasets_. The field handler module is separate from the bundle, to allow for re-use in other data architectures. 
 * A visualization bundle module, such as **dkan_recline** implements a single _visualization_ type, with the standard entity reference widget, with (typically) a single visualization field. This could be done either with **Features** (probably the easiest solution, since Features is already a dependency for **dkan_dataset**) or custom-coded into each bundle module.
 
 #### Teo's pow.
