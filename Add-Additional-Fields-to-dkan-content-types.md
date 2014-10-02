@@ -1,3 +1,5 @@
+FYI I MOVED THIS HERE: http://docs.getdkan.com/node/
+
 ## Adding new fields for dkan content types
 
 ### Field setup
