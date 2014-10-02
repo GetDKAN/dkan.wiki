@@ -1,4 +1,4 @@
-FYI I MOVED THIS HERE: http://docs.getdkan.com/node/
+FYI I MOVED THIS HERE: http://docs.getdkan.com/node/73
 
 ## Adding new fields for dkan content types
 
