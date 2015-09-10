@@ -1,1 +1,0 @@
-Visualization Entity documentation has moved: http://docs.getdkan.com/dkan-documentation/extending-dkan/visualization-entity-0
